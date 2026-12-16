@@ -112,7 +112,7 @@ O log do RADIUS é a **prova** da autenticação: é onde se vê se o acesso foi
 ### Registro
 
 | Item | Valor configurado |
-|——|——————-|
+|------|-------------------|
 | Servidor | |
 | AP (cliente) | |
 | Método EAP | |

@@ -33,7 +33,7 @@
 - Com **c** $\approx 3\times10^8$ m/s: para **2,4 GHz**, $\lambda \approx$ 12,5 cm; para **5 GHz**, $\lambda \approx$ 6 cm.
 
 | Faixa | Uso típico |
-|——-|———--|
+|-------|-----------|
 | 2,4 GHz | Wi-Fi, Bluetooth |
 | 5 GHz | Wi-Fi (mais canais) |
 | 6 GHz | Wi-Fi 6E |

@@ -50,7 +50,7 @@ O **Wi-Fi 5** foi feito para **altíssima velocidade** — ideal para vídeo e m
 ### Ficha Técnica
 
 | Item | 802.11ac |
-|——|———-|
+|------|----------|
 | Ano | 2013 |
 | Faixa | 5 GHz |
 | Taxa máx. | ~6,9 Gbps |
@@ -118,7 +118,7 @@ O **Wi-Fi 6** resolve o problema do "Wi-Fi cheio": mais dispositivos sem perder 
 ### Ficha Técnica
 
 | Item | 802.11ax |
-|——|———-|
+|------|----------|
 | Ano | 2019/2021 |
 | Faixas | 2,4 e 5 GHz |
 | Destaque | OFDMA |

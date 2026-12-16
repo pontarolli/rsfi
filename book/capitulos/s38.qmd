@@ -53,7 +53,7 @@ Ensaie **em voz alta**, com tempo cronometrado: a apresentação ensaiada é mui
 ### Roteiro
 
 | Tempo | Conteúdo | Responsável |
-|——-|———-|————-|
+|-------|----------|-------------|
 | | | |
 | | | |
 
@@ -98,7 +98,7 @@ Ensaie **em voz alta**, com tempo cronometrado: a apresentação ensaiada é mui
 ### Critérios de Avaliação
 
 | Critério | Peso |
-|———-|——|
+|----------|------|
 | Viabilidade técnica | Alto |
 | Justificativa | Alto |
 | Clareza | Médio |

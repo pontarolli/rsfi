@@ -50,7 +50,7 @@ O **802.11b** foi o responsável por levar o Wi-Fi para as casas — mesmo com v
 ### Ficha Técnica
 
 | Item | 802.11b |
-|——|———|
+|------|---------|
 | Ano | 1999 |
 | Faixa | 2,4 GHz |
 | Taxa máx. | 11 Mbps |
@@ -117,7 +117,7 @@ A escolha entre **2,4 GHz** (alcance) e **5 GHz** (velocidade) até hoje define 
 ### Comparação com o b
 
 | Item | 802.11a | 802.11b |
-|——|———|———|
+|------|---------|---------|
 | Faixa | 5 GHz | 2,4 GHz |
 | Taxa | 54 Mbps | 11 Mbps |
 | Alcance | menor | maior |

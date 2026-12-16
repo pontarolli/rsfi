@@ -26,7 +26,7 @@
 ### Comparação e Aplicações
 
 | Categoria | Alcance | Exemplo |
-|———--|———|———|
+|-----------|---------|---------|
 | WLAN | ~100 m | Wi-Fi |
 | WMAN | km | WiMax |
 | WWAN | dezenas de km | 4G/5G |

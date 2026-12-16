@@ -51,7 +51,7 @@ O 6 GHz não resolve tudo: exige **novos dispositivos** e tem **menor alcance**.
 ### Ficha Técnica
 
 | Item | Wi-Fi 6E | Wi-Fi 7 |
-|——|———-|———|
+|------|----------|---------|
 | Padrão | 802.11ax | 802.11be |
 | Faixa | +6 GHz | 2,4/5/6 GHz |
 | Destaque | 6 GHz | MLO |
@@ -109,7 +109,7 @@ O 6 GHz não resolve tudo: exige **novos dispositivos** e tem **menor alcance**.
 ### Registro em Tabela
 
 | SSID | Faixa | Canal | Sinal (dBm) |
-|——|——-|——-|————-|
+|------|-------|-------|-------------|
 | | | | |
 | | | | |
 
@@ -161,7 +161,7 @@ Ver o espectro "cheio" ajuda a entender por que escolher **bons canais** melhora
 ### Organizando os Dados
 
 | Padrão | Ano | Faixa | Taxa | Inovação |
-|——--|—--|——-|——|———-|
+|--------|-----|-------|------|----------|
 | b | | | | |
 | g | | | | |
 | n | | | | |

@@ -20,7 +20,7 @@
 ### Comparativo Geral
 
 | Categoria | Alcance | Padrão | Exemplo |
-|———--|———|——--|———|
+|-----------|---------|--------|---------|
 | WPAN | metros | 802.15 | Bluetooth |
 | WLAN | ~100 m | 802.11 | Wi-Fi |
 | WMAN | km | 802.16 | WiMax |
@@ -65,7 +65,7 @@ Não existe "melhor categoria": existe a categoria **adequada** a cada necessida
 ### Medidas Comuns
 
 | Valor | Significado |
-|——-|————-|
+|-------|-------------|
 | 0 dBm | 1 mW |
 | 10 dBm | 10 mW |
 | -70 dBm | sinal fraco (Wi-Fi) |

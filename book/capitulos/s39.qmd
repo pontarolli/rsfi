@@ -47,7 +47,7 @@ A recuperação não é só uma **segunda chance**: é a oportunidade de **realm
 ### Estratégia de Estudo
 
 | Tema | Tempo sugerido |
-|——|—————-|
+|------|----------------|
 | Fundamentos | 1 h |
 | Padrões | 1 h |
 | Segurança | 1 h |

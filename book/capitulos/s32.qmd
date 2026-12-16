@@ -36,7 +36,7 @@
 ### Escolhendo a Tecnologia
 
 | Necessidade | Tecnologia |
-|————-|———--|
+|-------------|-----------|
 | Alta taxa, local | Wi-Fi |
 | Baixo consumo, curto | BLE |
 | Longo alcance | LoRa/NB-IoT |

@@ -74,7 +74,7 @@ Um sinal forte pode ser **inútil** se o **ruído** for igualmente forte: o que 
 - APs residenciais usam **omni**; corredores e galpões pedem **setorial**; enlaces **ponto-a-ponto** usam **direcionais/parabólicas**.
 
 | Cenário | Antena |
-|———|——--|
+|---------|--------|
 | Casa/praça | Onidirecional |
 | Corredor/armazém | Setorial |
 | Enlace entre prédios | Direcional |

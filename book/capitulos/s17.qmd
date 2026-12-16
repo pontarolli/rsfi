@@ -115,7 +115,7 @@ O **MIMO** aproveita o multipercurso — antes um problema, agora transformado e
 ### Ficha Técnica
 
 | Item | 802.11n |
-|——|———|
+|------|---------|
 | Ano | 2009 |
 | Faixas | 2,4 e 5 GHz |
 | Taxa máx. | 600 Mbps |

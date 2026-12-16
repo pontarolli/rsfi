@@ -125,7 +125,7 @@ O **ZigBee** é feito para sensores: transmite **pouco** e **devagar**, mas dura
 ### Comparação
 
 | Item | IrDA | ZigBee |
-|——|——|——--|
+|------|------|--------|
 | Meio | Infravermelho | RF (2,4 GHz) |
 | Visada | Sim | Não |
 | Bateria | — | Muito baixa |

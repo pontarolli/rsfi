@@ -62,7 +62,7 @@ Aumentar o **ganho da antena** é uma forma eficiente de ampliar o alcance **sem
 ### Registro em Tabela
 
 | Antena | Tipo | Ganho (dBi) | Uso indicado |
-|——--|——|————-|————--|
+|--------|------|-------------|--------------|
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |

@@ -73,7 +73,7 @@ A arquitetura **em infraestrutura** domina o mundo real: quase todo Wi-Fi passa 
 ### Comparação
 
 | Topologia | AP | Uso |
-|———--|—-|—-|
+|-----------|----|----|
 | BSS | 1 | Célula única |
 | ESS | vários | Campus |
 | IBSS | nenhum | Ad hoc |

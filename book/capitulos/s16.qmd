@@ -49,7 +49,7 @@ O 802.11g foi o **"melhor dos dois mundos"**: velocidade do 5 GHz com a compatib
 ### Ficha Técnica
 
 | Item | 802.11g |
-|——|———|
+|------|---------|
 | Ano | 2003 |
 | Faixa | 2,4 GHz |
 | Taxa máx. | 54 Mbps |
@@ -82,7 +82,7 @@ O 802.11g foi o **"melhor dos dois mundos"**: velocidade do 5 GHz com a compatib
 ### Quadro Comparativo
 
 | Item | 802.11a | 802.11b | 802.11g |
-|——|———|———|———|
+|------|---------|---------|---------|
 | Ano | 1999 | 1999 | 2003 |
 | Faixa | 5 GHz | 2,4 GHz | 2,4 GHz |
 | Taxa máx. | 54 Mbps | 11 Mbps | 54 Mbps |

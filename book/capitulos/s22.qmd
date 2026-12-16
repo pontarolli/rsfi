@@ -27,7 +27,7 @@ Aula **prática em laboratório**: configuração de **AP + controller** e teste
 ### Registro e Cuidados
 
 | Local | AP conectado | Sinal | Observação |
-|——-|————--|——-|————|
+|-------|--------------|-------|------------|
 | | | | |
 | | | | |
 

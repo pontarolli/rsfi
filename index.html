@@ -1,21 +1,26 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Ricardo Pasquati Pontarolli">
+<meta name="dcterms.date" content="2027-12-04">
 
-<title>Redes sem Fio</title>
+<title>RSFI</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -27,21 +32,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./capitulos/s01.html" rel="next">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ece42c8223ec2bf36298a08f122c9a68.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7e59af76ff77570cd5be87fb1ae45fa8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -73,27 +85,463 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de ferramentas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Apresentação</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">RSFI</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/pontarolli/rsfi/tree/master/book/" title="Código fonte" class="quarto-navigation-tool px-1" aria-label="Código fonte"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo escuro" aria-label="Alternar modo escuro"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Procurar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Apresentação</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1º Bimestre — Fundamentos das Redes sem Fio</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 01 — Apresentação da Disciplina · Introdução às redes sem fio: histórico e terminologia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 02 — Transmissão por Ondas de Rádio · Categorias de Redes sem Fio: Visão Geral</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 03 — WPAN: Redes Pessoais sem Fio · WLAN: Redes Locais sem Fio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 04 — WMAN e WWAN: Redes Metropolitanas e Amplas · WLL: Acesso Local sem Fio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 06 — Comparativo entre as Categorias · Princípios de Radiofrequência (RF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 07 — Propagação de Ondas de Rádio · Reflexão, Difração e Espalhamento</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 08 — Interferência e Ruído · Tipos de Antenas: Onidirecionais e Direcionais</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 09 — Ganho de Sinal e Potência · Identificação de Antenas em Laboratório</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2º Bimestre — Acesso ao Meio e Padrões IEEE 802.11</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 11 — Métodos de Acesso ao Meio: Conceitos · CSMA/CA: Acesso em Redes sem Fio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 12 — Arquiteturas de Redes Wireless · Topologias: Infraestrutura e Ad Hoc</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 13 — Padrões IEEE 802.11: Visão Geral · 802.11 Original: Características</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 14 — Família 802.11b · Família 802.11a</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 16 — Família 802.11g · Comparação 802.11a/b/g</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 17 — Estudo de Caso: Comparação de Tecnologias · Padrões Modernos: 802.11n (Wi-Fi 4)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 18 — Padrões Modernos: 802.11ac (Wi-Fi 5) · Padrões Modernos: 802.11ax (Wi-Fi 6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 19 — Wi-Fi 6E, Wi-Fi 7 e Tendências Futuras · Prática de análise de espectro e pesquisa sobre a evolução do Wi-Fi</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3º Bimestre — Equipamentos, Segurança e Outras Tecnologias</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s21.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 21 — Configuração de Access Points · Wireless Controllers: Conceitos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s22.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 22 — Configuração de AP e Controller · Segurança em Redes sem Fio: Fundamentos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s23.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 23 — Fragilidades do WEP · Transição do WEP para o WPA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s24.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 24 — WPA2 — Conceitos · WPA2-PSK na Prática</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s26.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 26 — WPA2 Enterprise (EAP/802.1X) · Servidores RADIUS</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s27.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 27 — WPA3 e Segurança Moderna · Configuração de RADIUS Básico</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s28.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 28 — WPAN: Bluetooth · WPAN: Infrared e ZigBee</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s29.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 29 — WMAN e WiMax · Redes em Malha (Wimesh/Mesh)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4º Bimestre — Tecnologias Avançadas e Projeto de Redes Sem Fio</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s31.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 31 — VANETs: Redes Veiculares · Redes de Sensores sem Fio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s32.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 32 — IoT e Conectividade sem Fio · Projeto de Redes sem Fio: Planejamento</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s33.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 33 — Site Survey e Cobertura · Projeto Interdisciplinar com ASRE: Cenários</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s34.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 34 — Projeto Interdisciplinar: Divisão de Grupos · Projeto interdisciplinar: desenvolvimento (partes 1 e 2)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s36.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 36 — Projeto Interdisciplinar: Desenvolvimento (3) · Projeto Interdisciplinar: 1ª Entrega</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s37.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 37 — Feedback e Correção dos Erros · Ajustes e Finalização do Projeto</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s38.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 38 — Preparação das Apresentações · Apresentação dos projetos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capitulos/s39.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Semana 39 — Recuperação e Reavaliação · Encerramento do Ano Letivo</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#apresentação" id="toc-apresentação" class="nav-link active" data-scroll-target="#apresentação">Apresentação</a>
+  <ul class="collapse">
+  <li><a href="#identificação" id="toc-identificação" class="nav-link" data-scroll-target="#identificação">Identificação</a></li>
+  <li><a href="#conhecimentos-essenciais-do-currículo-de-referência" id="toc-conhecimentos-essenciais-do-currículo-de-referência" class="nav-link" data-scroll-target="#conhecimentos-essenciais-do-currículo-de-referência">Conhecimentos essenciais do currículo de referência</a></li>
+  <li><a href="#ementa" id="toc-ementa" class="nav-link" data-scroll-target="#ementa">Ementa</a></li>
+  <li><a href="#objetivos" id="toc-objetivos" class="nav-link" data-scroll-target="#objetivos">Objetivos</a></li>
+  <li><a href="#conteúdo-programático" id="toc-conteúdo-programático" class="nav-link" data-scroll-target="#conteúdo-programático">Conteúdo Programático</a></li>
+  <li><a href="#avaliação" id="toc-avaliação" class="nav-link" data-scroll-target="#avaliação">Avaliação</a></li>
+  <li><a href="#bibliografia-básica" id="toc-bibliografia-básica" class="nav-link" data-scroll-target="#bibliografia-básica">Bibliografia Básica</a></li>
+  <li><a href="#bibliografia-complementar" id="toc-bibliografia-complementar" class="nav-link" data-scroll-target="#bibliografia-complementar">Bibliografia Complementar</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/pontarolli/rsfi/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li><li><a href="https://github.com/pontarolli/rsfi/blob/master/book/index.qmd" class="toc-action"><i class="bi empty"></i>Ver o código fonte</a></li></ul></div></nav>
+    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Redes sem Fio</h1>
+<h1 class="title">RSFI</h1>
+<p class="subtitle lead">Redes sem Fio</p>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ricardo Pasquati Pontarolli </p>
+          </div>
+  </div>
     
+    <div>
+    <div class="quarto-title-meta-heading">Data de Publicação</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">12/04/2027</p>
+    </div>
+  </div>
   
     
   </div>
@@ -103,60 +551,183 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>Curso:</strong> Técnico em Redes de Computadores Integrado ao Ensino Médio — 3º ano <strong>Câmpus:</strong> IFSP Boituva <strong>Professor:</strong> Ricardo Pasquati Pontarolli (<a href="mailto:pasquati@ifsp.edu.br">pasquati@ifsp.edu.br</a>)</p>
-<section id="aulas" class="level2">
-<h2 class="anchored" data-anchor-id="aulas">Aulas</h2>
-<ol start="0" type="1">
-<li><a href="aulas/00-apresentacao-avaliacao.html">Apresentação da disciplina e critérios de avaliação</a></li>
-<li><a href="aulas/01-introducao-redes-sem-fio.html">Introdução às redes sem fio</a></li>
-<li><a href="aulas/02-categorias-redes-sem-fio.html">Categorias de redes sem fio: WPAN, WLAN, WMAN, WWAN e WLL</a></li>
-<li><a href="aulas/03-tecnologias-wpan.html">Tecnologias WPAN: Bluetooth, Zigbee, UWB, NFC e Infrared</a></li>
-<li><a href="aulas/04-tecnologias-wlan-wifi.html">Tecnologias WLAN: Wi-Fi, OFDM, CSMA/CA e MIMO</a></li>
-<li><a href="aulas/05-evolucao-802-11.html">Evolução do Wi-Fi: 802.11a, 802.11b e 802.11g</a></li>
-<li><a href="aulas/06-wman-wimax-wimesh.html">WMAN: WiMAX e Wimesh</a></li>
-<li><a href="aulas/07-wwan-celular-vanets.html">WWAN: redes celulares (3G/4G/5G) e VANETs</a></li>
-<li><a href="aulas/08-principios-radiofrequencia.html">Princípios de radiofrequência: propagação, reflexão e interferência</a></li>
-<li><a href="aulas/09-antenas-ganho-sinal.html">Tipos de antenas e ganho de sinal (dBi)</a></li>
-<li><a href="aulas/10-metodos-acesso-meio.html">Métodos de acesso ao meio: CSMA/CA, RTS/CTS, TDMA/FDMA/CDMA/OFDMA</a></li>
-<li><a href="aulas/11-arquiteturas-redes-wireless.html">Arquiteturas de redes wireless: IBSS, BSS, ESS e roaming</a></li>
-<li><a href="aulas/12-seguranca-wep.html">Segurança em redes sem fio I: WEP e suas fraquezas</a></li>
-<li><a href="aulas/13-seguranca-wpa-wpa2.html">Segurança em redes sem fio II: WPA, WPA2, PSK e EAP</a></li>
-<li><a href="aulas/14-projetos-redes-sem-fio.html">Projetos de redes sem fio: site survey e link budget</a></li>
-<li><a href="aulas/15-revisao-geral.html">Revisão geral e estudo de caso de projeto de rede sem fio</a></li>
-</ol>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Nota
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Nos slides, use as setas do teclado para navegar, <strong>S</strong> para abrir as notas do professor e <strong>O</strong> para visão geral dos slides.</p>
-</div>
-</div>
+<section id="apresentação" class="level1 unnumbered">
+<h1 class="unnumbered">Apresentação</h1>
+<p>Este é o livro da disciplina <strong>Redes sem Fio</strong> do Técnico em Redes de Computadores do IFSP Boituva. Cada capítulo corresponde a uma <strong>semana</strong> do cronograma e reúne o conteúdo das duas aulas daquela semana. As semanas de avaliação não têm capítulo.</p>
+<blockquote class="blockquote">
+<p>O conteúdo veio dos slides usados até 2026 (convertidos para o formato de livro em 16/12/2026). Diagramas que existiam só nos slides (TikZ) não aparecem aqui.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>Baseado no <strong>Plano de Ensino</strong> e no <strong>Plano de Aulas</strong> do PPC do curso (arquivos <code>BTVRSFI.pdf</code> e <code>plano-de-aula.pdf</code>).</p>
+</blockquote>
+<section id="identificação" class="level2">
+<h2 class="anchored" data-anchor-id="identificação">Identificação</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Campo</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Curso</td>
+<td>Técnico em Redes de Computadores Integrado ao Ensino Médio</td>
+</tr>
+<tr class="even">
+<td>Componente curricular</td>
+<td>Redes sem Fio</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>Obrigatório/Técnica</td>
+</tr>
+<tr class="even">
+<td>Núcleo</td>
+<td>NET</td>
+</tr>
+<tr class="odd">
+<td>Série</td>
+<td>3º</td>
+</tr>
+<tr class="even">
+<td>Sigla</td>
+<td>BTVRSFI</td>
+</tr>
+<tr class="odd">
+<td>Aulas semanais</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Total de aulas</td>
+<td>80</td>
+</tr>
+<tr class="odd">
+<td>Carga horária presencial</td>
+<td>60 h</td>
+</tr>
+<tr class="even">
+<td>Carga horária em laboratório</td>
+<td>60 h</td>
+</tr>
+<tr class="odd">
+<td>Docentes</td>
+<td>Marcelo Frate · Andre Luyde da Silva Souza · Ricardo Pasquati Pontarolli</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="atividades-avaliativas" class="level2">
-<h2 class="anchored" data-anchor-id="atividades-avaliativas">Atividades Avaliativas</h2>
-<p>Entrega individual via GitHub. Comece pelas instruções abaixo.</p>
-<ol start="0" type="1">
-<li><a href="atividades/0-instrucoes-entrega.html">Instruções e Regras de Entrega</a></li>
-<li><a href="atividades/atividade-1-introducao-redes-sem-fio.html">Introdução às Redes sem Fio e Categorias: WPAN, WLAN, WMAN, WWAN, WLL</a> (Entrega 20/08, das 8h00 às 12h00)</li>
-<li><a href="atividades/atividade-2-tecnologias-wireless.html">Tecnologias: Wifi, Infrared, Wimax, Wimesh, Bluetooth e VANETs</a> (Entrega 27/08, das 8h00 às 12h00)</li>
-<li><a href="atividades/atividade-3-evolucao-802-11.html">Evolução da Família IEEE 802.11: 802.11a, 802.11b e 802.11g</a> (Entrega 27/08, das 8h00 às 12h00)</li>
-<li>Protocolos de Segurança: WEP, WPA e WPA2 (PSK e EAP) <em>(em breve)</em></li>
-<li>Tipos de Antenas de Comunicação <em>(em breve)</em></li>
-<li>Projetos de Redes sem Fio <em>(em breve)</em></li>
-</ol>
+<section id="conhecimentos-essenciais-do-currículo-de-referência" class="level2">
+<h2 class="anchored" data-anchor-id="conhecimentos-essenciais-do-currículo-de-referência">Conhecimentos essenciais do currículo de referência</h2>
+<p>Redes de Computadores/Redes de Computadores.</p>
+</section>
+<section id="ementa" class="level2">
+<h2 class="anchored" data-anchor-id="ementa">Ementa</h2>
+<p>O componente curricular conceitua e aplica os protocolos de redes sem fio e dos equipamentos de comunicação de dados. Estuda os sistemas de transmissão sem fio, terminologia, princípios de Radiofrequência e métodos de acesso em redes sem fio.</p>
+</section>
+<section id="objetivos" class="level2">
+<h2 class="anchored" data-anchor-id="objetivos">Objetivos</h2>
+<ul>
+<li>Conhecer as arquiteturas, conceitos, tecnologias e padronizações em redes sem fio;</li>
+<li>Compreender como utilizar ferramentas para redes sem fio;</li>
+<li>Aplicar a execução de um projeto e instalação de uma rede sem fio.</li>
+</ul>
+</section>
+<section id="conteúdo-programático" class="level2">
+<h2 class="anchored" data-anchor-id="conteúdo-programático">Conteúdo Programático</h2>
+<blockquote class="blockquote">
+<p>Lista ordenada pela semana em que cada tópico é trabalhado (segue a ordem das aulas, de <code>s01</code> a <code>s40</code>). Os valores entre parênteses indicam as semanas correspondentes; marque o checkbox ao confirmar a cobertura.</p>
+</blockquote>
+<ul class="task-list">
+<li><label><input type="checkbox">Introdução às redes sem fio (s01 a s02)</label></li>
+<li><label><input type="checkbox">Categorias de redes sem fio: WPAN, WLAN, WMAN, WWAN, WLL (s02 a s06)</label></li>
+<li><label><input type="checkbox">Tipos de antenas de comunicação (s06 a s09)</label></li>
+<li><label><input type="checkbox">Evolução das tecnologias da Família IEEE 802.11: 802.11a, 802.11b e 802.11g (s13 a s16)</label></li>
+<li><label><input type="checkbox">Tecnologias: Wi-Fi, Infrared, Wimax, Wimesh, Bluetooth, VANETs (Wi-Fi s13 a s21; Infrared e Bluetooth s28; Wimax e Wimesh s29; VANETs s31)</label></li>
+<li><label><input type="checkbox">Conceitos sobre protocolos de segurança: WEP, WPA-WPA2 (PSK e EAP) (personal e enterprise) (WEP s23; WPA/WPA2 PSK s23 a s24; Enterprise/EAP s26 a s27)</label></li>
+<li><label><input type="checkbox">Projetos de redes sem fio (s32 a s38)</label></li>
+</ul>
+</section>
+<section id="avaliação" class="level2">
+<h2 class="anchored" data-anchor-id="avaliação">Avaliação</h2>
+<p>O sistema avaliativo é embasado em <strong>duas atividades avaliativas por bimestre</strong>, postadas no <strong>Moodle</strong> (questões de múltipla escolha e/ou dissertativas), disponíveis por período não superior a 24 horas, além de uma <strong>avaliação bimestral</strong>. A nota final corresponde à <strong>média ponderada</strong> (pesos diferentes) entre todas as atividades. Aprovação: <strong>MF ≥ 6,0</strong> e frequência às aulas (FA) <strong>≥ 75%</strong>.</p>
+</section>
+<section id="bibliografia-básica" class="level2">
+<h2 class="anchored" data-anchor-id="bibliografia-básica">Bibliografia Básica</h2>
+<ul>
+<li>RAPPAPORT, Theodore S. <em>Comunicações Sem Fio: Princípios e Práticas</em>. 2. ed.&nbsp;Pearson Universidades, 2008. ISBN 978-8576051985.</li>
+<li>ROCHOL, Juergen. <em>Sistemas de Comunicação Sem Fio — Conceitos e Aplicações</em>. v. 24. Bookman, 2018. ISBN 978-8582604557.</li>
+<li>SILVA, Fernanda Rosa da et al.&nbsp;<em>Redes Sem Fio</em>. Grupo A, 2021. ISBN 978-6556901374.</li>
+</ul>
+</section>
+<section id="bibliografia-complementar" class="level2">
+<h2 class="anchored" data-anchor-id="bibliografia-complementar">Bibliografia Complementar</h2>
+<ul>
+<li>KUMAR, Ch. Niranjan. <em>Redes de comunicação sem fio reconfiguráveis</em>. KS OmniScriptum Publishing, 2022. ISBN 978-6203394689.</li>
+<li>LUGLI, Alexandre Baratella; SANTOS, Max Mauro Dias. <em>Redes sem fio para automação industrial</em>. Érica, 2013. ISBN 978-8536504988.</li>
+<li>MORAES, Alexandre Fernandes. <em>Redes Sem Fio — Instalação, Configuração e Segurança: Fundamentos</em>. Érica Saraiva, 2010. ISBN 978-8536503158.</li>
+</ul>
+<hr>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Alternar modo escuro");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Alternar modo escuro");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
@@ -228,12 +799,13 @@ Nota
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/pontarolli\.github\.io\/rsfi\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -242,8 +814,69 @@ Nota
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -257,6 +890,7 @@ Nota
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -419,44 +1053,54 @@ Nota
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -555,22 +1199,21 @@ Nota
     }
   });
   </script>
-</div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-<p>IFSP Boituva · Técnico em Redes de Computadores</p>
-</div>   
-    <div class="nav-footer-center">
-      &nbsp;
-    </div>
-    <div class="nav-footer-right">
-<p>Ricardo Pasquati Pontarolli</p>
-</div>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
   </div>
-</footer>
+  <div class="nav-page nav-page-next">
+      <a href="./capitulos/s01.html" class="pagination-link" aria-label="Semana 01 — Apresentação da Disciplina · Introdução às redes sem fio: histórico e terminologia">
+        <span class="nav-page-text"><span class="chapter-title">Semana 01 — Apresentação da Disciplina · Introdução às redes sem fio: histórico e terminologia</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
 
 
 
 
-</body></html>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/pontarolli/rsfi/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li><li><a href="https://github.com/pontarolli/rsfi/blob/master/book/index.qmd" class="toc-action"><i class="bi empty"></i>Ver o código fonte</a></li></ul></div></div></div></footer></body></html>

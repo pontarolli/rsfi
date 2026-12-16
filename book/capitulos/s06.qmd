@@ -1,0 +1,86 @@
+# Semana 06 — Comparativo entre as Categorias · Princípios de Radiofrequência (RF) {#sec-s06}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 9:** Comparativo entre as Categorias
+- **Aula 10:** Princípios de Radiofrequência (RF)
+:::
+
+## Aula 9 — Comparativo entre as Categorias
+
+### Objetivos da Aula
+
+- **Comparar** WPAN, WLAN, WMAN, WWAN e WLL.
+- Relacionar **alcance, banda e uso**.
+- Escolher a categoria adequada a cada **cenário**.
+
+### Panorama: do pessoal ao global
+
+### Alcance × Banda
+
+### Comparativo Geral
+
+| Categoria | Alcance | Padrão | Exemplo |
+|———--|———|——--|———|
+| WPAN | metros | 802.15 | Bluetooth |
+| WLAN | ~100 m | 802.11 | Wi-Fi |
+| WMAN | km | 802.16 | WiMax |
+| WWAN | dezenas de km | Celular | 4G/5G |
+| WLL | até km | Vários | Enlace fixo |
+
+### Critérios de Escolha
+
+- **Distância** a cobrir.
+- **Taxa** de dados necessária.
+- **Custo** e infraestrutura.
+- **Mobilidade** desejada.
+
+::: {.callout-note}
+Não existe "melhor categoria": existe a categoria **adequada** a cada necessidade e contexto.
+:::
+
+### Cenários Práticos
+
+### Resumo da Aula
+
+- As categorias diferem em **alcance e uso**.
+- A escolha depende do **cenário**.
+- Tecnologias se **complementam**: um celular usa **todas** ao mesmo tempo.
+
+## Aula 10 — Princípios de Radiofrequência (RF)
+
+### Objetivos da Aula
+
+- Compreender os **princípios da RF**.
+- Entender **potência, atenuação e decibel**.
+- Reconhecer a importância da RF para as redes sem fio.
+
+### O que é Radiofrequência?
+
+### Potência, dB e dBm
+
+### Atenuação e Obstáculos
+
+### Ganho, Perda e Balanço do Enlace
+
+### Medidas Comuns
+
+| Valor | Significado |
+|——-|————-|
+| 0 dBm | 1 mW |
+| 10 dBm | 10 mW |
+| -70 dBm | sinal fraco (Wi-Fi) |
+| -30 dBm | sinal forte (Wi-Fi) |
+
+### Resumo e Atividade
+
+- RF é a **base física** das redes sem fio; a potência se mede em **W/mW** e **dBm**.
+- **Atenuação** e **ganho** definem a qualidade — o balanço do enlace decide se há sinal.
+
+::: {.callout-note}
+**Atividades:** por que o sinal fica fraco longe do roteador? Para que serve a escala em **dB**?
+:::
+
+### Referências
+
+- RAPPAPORT, T. S. *Comunicações Sem Fio*. Pearson.
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.

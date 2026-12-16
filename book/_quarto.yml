@@ -1,0 +1,70 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "RSFI"
+  subtitle: "Redes sem Fio"
+  author: "Ricardo Pasquati Pontarolli"
+  date: "16/12/2026"
+  date-format: "DD/MM/YYYY"
+  site-url: https://pontarolli.github.io/rsfi/
+  repo-url: https://github.com/pontarolli/rsfi
+  repo-subdir: book
+  repo-branch: master
+  repo-actions: [issue, source]
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "1º Bimestre — Fundamentos das Redes sem Fio"
+      chapters:
+        - capitulos/s01.qmd
+        - capitulos/s02.qmd
+        - capitulos/s03.qmd
+        - capitulos/s04.qmd
+        - capitulos/s06.qmd
+        - capitulos/s07.qmd
+        - capitulos/s08.qmd
+        - capitulos/s09.qmd
+    - part: "2º Bimestre — Acesso ao Meio e Padrões IEEE 802.11"
+      chapters:
+        - capitulos/s11.qmd
+        - capitulos/s12.qmd
+        - capitulos/s13.qmd
+        - capitulos/s14.qmd
+        - capitulos/s16.qmd
+        - capitulos/s17.qmd
+        - capitulos/s18.qmd
+        - capitulos/s19.qmd
+    - part: "3º Bimestre — Equipamentos, Segurança e Outras Tecnologias"
+      chapters:
+        - capitulos/s21.qmd
+        - capitulos/s22.qmd
+        - capitulos/s23.qmd
+        - capitulos/s24.qmd
+        - capitulos/s26.qmd
+        - capitulos/s27.qmd
+        - capitulos/s28.qmd
+        - capitulos/s29.qmd
+    - part: "4º Bimestre — Tecnologias Avançadas e Projeto de Redes Sem Fio"
+      chapters:
+        - capitulos/s31.qmd
+        - capitulos/s32.qmd
+        - capitulos/s33.qmd
+        - capitulos/s34.qmd
+        - capitulos/s36.qmd
+        - capitulos/s37.qmd
+        - capitulos/s38.qmd
+        - capitulos/s39.qmd
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    number-sections: false
+
+lang: pt-BR

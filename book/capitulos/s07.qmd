@@ -1,0 +1,86 @@
+# Semana 07 — Propagação de Ondas de Rádio · Reflexão, Difração e Espalhamento {#sec-s07}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 11:** Propagação de Ondas de Rádio
+- **Aula 12:** Reflexão, Difração e Espalhamento
+:::
+
+## Aula 11 — Propagação de Ondas de Rádio
+
+### Objetivos da Aula
+
+- Compreender como as ondas se **propagam**.
+- Conhecer os tipos de **propagação**.
+- Relacionar propagação e **cobertura**.
+
+### Tipos de Propagação
+
+- A onda de rádio se **espalha** a partir da antena; a energia se distribui e **enfraquece**.
+- **Espaço livre** (sem obstáculos), **terrestre** (próxima ao solo), **ionosférica** (reflete na ionosfera, longas distâncias) e **linha de visada (LOS)**.
+
+### Linha de Visada e Zona de Fresnel
+
+- Antenas "se veem" **diretamente** — ideal para enlaces **ponto-a-ponto**.
+- A **zona de Fresnel** (elipse em volta da visada) deve estar **livre**; obstáculos bloqueiam ou **enfraquecem** o sinal.
+
+### Propagação em Ambiente Fechado
+
+- **Fatores que afetam:** distância, obstáculos (paredes, móveis, árvores), frequência e **interferências**.
+- Em ambientes internos o sinal chega por **vários percursos** (reflexões) — o **multipercurso** degrada a recepção.
+
+### Resumo e Atividade
+
+- As ondas se propagam de várias formas; a **linha de visada** e os obstáculos são **decisivos**.
+- Ambientes internos geram **multipercurso**; a zona de **Fresnel** deve ficar livre.
+
+::: {.callout-note}
+**Atividade:** por que o sinal do Wi-Fi cai atrás de uma **parede**? O que é a **linha de visada**?
+:::
+
+## Aula 12 — Reflexão, Difração e Espalhamento
+
+### Objetivos da Aula
+
+- Compreender os **fenômenos** que afetam a RF.
+- Diferenciar **reflexão, difração e espalhamento**.
+- Relacionar esses efeitos à **qualidade** do sinal.
+
+### Reflexão
+
+- A onda "**bate**" em uma superfície e **muda de direção**; o ângulo de incidência é igual ao de reflexão.
+- Ocorre em metais, paredes e água — e pode causar **multipercurso**.
+
+### Difração
+
+- A onda **contorna** obstáculos: explica por que o sinal chega **atrás** de uma parede.
+- Mais pronunciada em frequências **mais baixas**.
+
+### Espalhamento (Scattering)
+
+- A onda é **dispersada** por obstáculos **pequenos** (folhas, chuva, superfícies rugosas).
+- A energia se espalha em **várias direções**.
+
+### Multipercurso, Fading e Mitigação
+
+- Vários caminhos para o mesmo sinal: as versões chegam **em tempos diferentes** — causa **interferência** e erros.
+- No Wi-Fi, o sinal **oscila** ao mover o dispositivo (**fading**), com quedas e **retransmissões**.
+- **Como mitigar:** AP central e **elevado**, evitar obstáculos **metálicos**, usar **MIMO** e ajustar **canais/potência**.
+
+::: {.callout-note}
+O **multipercurso** é uma das maiores causas de instabilidade no Wi-Fi — daí a importância da posição do AP.
+:::
+
+### Resumo e Atividade
+
+- A RF sofre **reflexão, difração e espalhamento**; juntos, geram **multipercurso** e instabilidade.
+- Bons projetos **mitigam** esses efeitos (posição do AP, MIMO, canais).
+
+::: {.callout-note}
+**Atividade:** dê um exemplo de **difração** no seu dia a dia. Como o **multipercurso** afeta o Wi-Fi?
+:::
+
+### Referências
+
+- RAPPAPORT, T. S. *Comunicações Sem Fio*. Pearson.
+- ROCHOL, J. *Sistemas de Comunicação Sem Fio*. Bookman.
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.

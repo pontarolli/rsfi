@@ -1,0 +1,93 @@
+# Semana 24 — WPA2 — Conceitos · WPA2-PSK na Prática {#sec-s24}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 39:** WPA2 — Conceitos
+- **Aula 40:** WPA2-PSK na Prática
+:::
+
+## Aula 39 — WPA2 — Conceitos
+
+### Objetivos da Aula
+
+- Conhecer o **WPA2**.
+- Entender **AES** e **CCMP**.
+- Diferenciar **Personal** e **Enterprise**.
+
+### Do WPA ao WPA2
+
+- **2004**: criado o **WPA2** (padrão IEEE **802.11i**).
+- Substituiu o **TKIP** pelo **CCMP**, baseado em **AES**.
+- Obrigatório nos **novos** dispositivos certificados.
+- Até hoje é a base da segurança da **maioria** das redes.
+
+### Conceitos-Chave
+
+### AES e CCMP
+
+- **AES**: cifra moderna, muito mais **forte** que o RC4.
+- **CCMP**: modo de operação que garante **confidencialidade** e **integridade**.
+
+### Personal vs Enterprise
+
+::: {.callout-note}
+Na **Enterprise**, cada usuário tem **credenciais próprias** — mais controle e rastreabilidade.
+:::
+
+### O Handshake de 4 Vias
+
+- Troca de mensagens entre **cliente** e **access point**.
+- Os dois calculam a mesma **chave de sessão** (PTK).
+- A senha **nunca** viaja pela rede.
+
+### Resumo e Atividade
+
+- **WPA2** (802.11i): **AES + CCMP**, muito mais forte que o WPA.
+- **Personal** (PSK) para casas; **Enterprise** (802.1X) para empresas.
+- O **handshake de 4 vias** deriva a chave de sessão com segurança.
+
+::: {.callout-note}
+**Atividades:** compare **TKIP** e **CCMP**. Quando usar **Personal** e quando usar **Enterprise**?
+:::
+
+## Aula 40 — WPA2-PSK na Prática
+
+### Objetivos da Aula
+
+- Entender o papel da **senha** no WPA2-PSK.
+- Conhecer os **ataques** mais comuns.
+- Aplicar **boas práticas** de configuração.
+
+### Senhas Fortes
+
+- O WPA2 depende da **qualidade da senha**.
+- Senhas curtas ou comuns caem em **ataques de dicionário**.
+- Frases-senha longas tornam o ataque **inviável**.
+
+### Da Senha à Chave
+
+- A senha vira a **PMK** (chave mestra) com **PBKDF2 + SSID**.
+- O **handshake** deriva a **PTK**, usada para cifrar os dados.
+- A senha **nunca** é transmitida.
+
+### Ataques Comuns
+
+- **Captura do handshake** (com **deauth**) e quebra **offline**.
+- Só funciona se a senha for **fraca**.
+- **WPS**: PIN de 8 dígitos reduz muito a segurança.
+
+### Boas Práticas
+
+### Resumo e Atividade
+
+- A segurança do WPA2-PSK depende da **senha**.
+- Ataques exploram **senhas fracas** e o **WPS**.
+- **Boas práticas** protegem a rede.
+
+::: {.callout-note}
+**Atividades:** teste a força de senhas no laboratório. Configure uma rede com **WPS desativado** e senha longa.
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- MORAES, A. F. *Redes Sem Fio*. Érica.

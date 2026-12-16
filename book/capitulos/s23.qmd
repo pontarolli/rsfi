@@ -1,0 +1,109 @@
+# Semana 23 — Fragilidades do WEP · Transição do WEP para o WPA {#sec-s23}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 37:** Fragilidades do WEP
+- **Aula 38:** Transição do WEP para o WPA
+:::
+
+## Aula 37 — Fragilidades do WEP
+
+### Objetivos da Aula
+
+- Conhecer o **WEP** e seu funcionamento.
+- Compreender suas **fragilidades**.
+- Entender por que foi **abandonado**.
+
+### O que é o WEP?
+
+- **Wired Equivalent Privacy** (1999): primeiro mecanismo de segurança do Wi-Fi.
+- Objetivo: dar segurança "**equivalente ao cabo**".
+- Criptografia baseada em **RC4**, com **chave compartilhada** e vetor de inicialização (**IV**) de 24 bits.
+
+### Como Funcionava
+
+- Chave **compartilhada** entre todos os clientes.
+- IV de **24 bits** concatenado à chave.
+- **RC4** gera o keystream; **XOR** com os dados.
+
+### As Fragilidades
+
+- **IV curto** (24 bits) → repetição previsível.
+- Chave **fraca**, derivada do IV.
+- **RC4** vulnerável: keystreams repetidos quebram a cifra.
+
+### O Ataque
+
+- Capturar **muitos pacotes** no ar.
+- Explorar a **repetição** dos IVs.
+- Recuperar a **chave** em minutos.
+
+::: {.callout-note}
+O WEP foi **quebrado** e é considerado **inseguro**: não deve ser usado em nenhum cenário.
+:::
+
+### Consequências e Lição
+
+- Segurança **não** é só "ter senha".
+- Algoritmos e **implementação** precisam ser robustos.
+- A evolução constante é **necessária** — foi o que motivou o **WPA**.
+
+### Resumo e Atividade
+
+- WEP: primeira tentativa de segurança do Wi-Fi.
+- **RC4 + IV curto** → repetição de keystream → **quebrável**.
+- **Nunca** usar WEP.
+
+::: {.callout-note}
+**Atividades:** por que o **IV curto** é um problema? Qual a **lição** do WEP para projetos atuais?
+:::
+
+## Aula 38 — Transição do WEP para o WPA
+
+### Objetivos da Aula
+
+- Compreender a criação do **WPA**.
+- Conhecer as melhorias em relação ao **WEP**.
+- Entender o conceito de **TKIP**.
+
+### A Necessidade do WPA
+
+- WEP foi **quebrado**; era preciso uma solução **rápida**.
+- Sem trocar **todo** o hardware existente.
+
+### O que é o WPA?
+
+- **Wi-Fi Protected Access** (2003): melhoria **intermediária**.
+- Compatível com hardware **antigo** — atualização de **firmware**.
+- Introduziu o **TKIP** como novo protocolo de chaves.
+
+### TKIP
+
+- **Temporal Key Integrity Protocol**: chaves **temporárias por pacote**.
+- Corrige o problema do **IV curto** do WEP (IV maior + mistura de chave).
+- Adiciona **verificação de integridade** (MIC) aos dados.
+
+### Melhorias e Limitações
+
+::: {.callout-note}
+O WPA foi um **remendo inteligente**: melhorou a segurança sem descartar os equipamentos já instalados.
+:::
+
+### O Caminho
+
+- WEP → **WPA** → **WPA2** → **WPA3**.
+- Cada passo corrigiu falhas do anterior; a evolução continua.
+
+### Resumo e Atividade
+
+- **WPA** surgiu para substituir o WEP, sem trocar o hardware.
+- Introduziu **TKIP**: chaves temporárias por pacote e **MIC**.
+- Foi uma solução **provisória** — o caminho seguiu até o WPA3.
+
+::: {.callout-note}
+**Atividades:** o que é **TKIP**? Por que o WPA foi uma solução "provisória"?
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- MORAES, A. F. *Redes Sem Fio*. Érica.

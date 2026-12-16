@@ -23,7 +23,25 @@
 __pycache__/
 *.pyc
 
-# Configuração local do Claude Code (não é conteúdo do curso)
+# Instruções e arquivos de agentes de IA (não publicar)
+/AGENTS.md
+/CLAUDE.md
 /.claude/
+/.opencode/
+/.cursor/
+/.gemini/
+/.codex/
+/.aider*
+/opencode.json
+/opencode.jsonc
 
 **/*.quarto_ipynb
+
+# Antiga pasta backup/<disciplina>, juntada aqui em 2026-12-16: site Quarto
+# antigo, atividades e rascunhos do 1º semestre. Arquivo de consulta, não publicar.
+/legado/
+# Livros e artigos de terceiros
+/referencias/
+
+# Provas (gabaritos) e trabalhos/notas dos alunos (dados pessoais) — não versionar
+/avaliacoes/

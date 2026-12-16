@@ -1,0 +1,37 @@
+# Renderiza o book Quarto (pasta book/) e publica no branch gh-pages,
+# que é a fonte do GitHub Pages deste repositório.
+# Roda a cada push na master que mexa no book, ou manualmente (Actions > Run workflow).
+name: Publicar book no GitHub Pages
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "book/**"
+      - ".github/workflows/publicar-book.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar o Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Renderizar e publicar no gh-pages
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+          path: book
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

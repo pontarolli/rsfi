@@ -1,0 +1,110 @@
+# Semana 01 — Apresentação da Disciplina · Introdução às redes sem fio: histórico e terminologia {#sec-s01}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 1:** Apresentação da Disciplina
+- **Aula 2:** Introdução às redes sem fio: histórico e terminologia
+:::
+
+## Aula 1 — Apresentação da Disciplina
+
+### Bem-vindos!
+
+- **Disciplina:** Redes sem Fio (RSFI) — Técnico em Redes de Computadores (Integrado ao Ensino Médio).
+- **Carga horária:** 60 h, 2 aulas por semana, com forte componente **prático**.
+- **Professores:** Marcelo Frate · Andre Luyde da Silva Souza · Ricardo Pontarolli.
+
+### Ementa (visão geral)
+
+- **Fundamentos:** radiofrequência, ondas e antenas.
+- **Categorias:** WPAN, WLAN, WMAN, WWAN e WLL.
+- **Tecnologias:** Wi-Fi, Bluetooth, ZigBee, WiMax, VANETs.
+- **Padrões IEEE 802.11:** b, a, g, n, ac, ax.
+- **Segurança:** WEP, WPA/WPA2 (PSK e EAP).
+- **Projeto e instalação** de uma rede sem fio.
+
+### Metodologia
+
+- **Aulas expositivas** dialogadas e **demonstrações práticas** com equipamentos.
+- **Simulações** em software e **laboratório** com Access Points e controladores.
+- **Projeto** de rede sem fio ao longo do curso.
+
+### Avaliação
+
+- **2 atividades avaliativas** por bimestre (Moodle) + **1 avaliação bimestral**; média **ponderada**.
+- Aprovação: **MF $\ge$ 6,0** e frequência **$\ge$ 75%**.
+
+::: {.callout-note}
+A maior parte da carga horária é **prática**: esta disciplina se aprende **fazendo** — configurando, medindo e testando.
+:::
+
+### Expectativas e Combinados
+
+- **Participação** nas aulas práticas e **cuidado** com os equipamentos.
+- **Curiosidade** para investigar o espectro e as redes; entregas **no prazo**.
+- Segurança **elétrica** no laboratório e manuseio **cuidadoso** de antenas e rádios.
+- **Respeito** e **colaboração** nos grupos.
+
+### Resumo e Atividade
+
+- A disciplina trata das **redes sem fio** em teoria e prática: dos **fundamentos de RF** ao **projeto** de uma rede.
+- A **prática em laboratório** é central; a avaliação combina **atividades + prova**.
+
+::: {.callout-note}
+**Atividade inicial:** cite **três** redes sem fio que você usa no dia a dia. Onde está o **Access Point** da sua casa/escola?
+:::
+
+## Aula 2 — Introdução às redes sem fio: histórico e terminologia
+
+### Objetivos da Aula
+
+- Conhecer a **história** e a **evolução** das comunicações sem fio.
+- Situar as redes sem fio no **presente** (Wi-Fi, celular, IoT).
+- Fixar a **terminologia**: STA, AP, SSID, BSSID e célula.
+- Diferenciar **móvel × sem fio**, **banda** e **canal**.
+
+### As Origens
+
+- **Ondas de rádio** no fim do século XIX (Hertz, Marconi): comunicação **sem cabos**.
+- **Rádio e TV**: as primeiras comunicações sem fio de **massa**.
+- Do **analógico ao digital**, com **satélites** e **telefonia celular** nos anos 1980/90.
+
+### Do Wi-Fi às redes móveis
+
+- **IEEE 802.11** (fim dos anos 1990) padroniza o Wi-Fi; a **Wi-Fi Alliance** certifica os equipamentos.
+- Celular: do **1G** analógico ao **5G** — mais **velocidade**, capacidade e integração com a internet.
+- **Hoje:** Wi-Fi em casas, escolas e empresas, com **Bluetooth**, **ZigBee**, **5G** e **IoT**.
+
+### Termos Básicos: STA, AP e a rede
+
+- **Enlace sem fio:** conexão sem cabo físico. **Nó (host):** dispositivo com interface sem fio.
+- **Estação (STA):** cliente da rede. **Access Point (AP):** conecta as estações à rede e cria uma **célula**.
+- O AP liga a rede sem fio à **rede cabeada** (rede de distribuição).
+
+### Célula, SSID e BSSID
+
+- **Célula:** área de cobertura de um AP. **Roaming/handoff:** troca de AP **sem perder** a conexão.
+- **SSID:** nome da rede (ex.: "IFSP-Alunos"). **BSSID:** endereço **MAC** do AP. **ESSID:** nome comum a vários APs.
+
+### Banda, canal e mobilidade
+
+- **Banda:** faixa de frequências (2,4 GHz, 5 GHz). **Canal:** subdivisão da banda. **Largura de banda:** capacidade de transmissão.
+- **WLAN:** rede local sem fio. **Móvel $\ne$ sem fio:** mobilidade versus ausência de cabo.
+
+::: {.callout-note}
+Nem toda rede sem fio é **móvel**, e nem toda rede móvel é **sem fio** — os conceitos são diferentes.
+:::
+
+### Resumo e Atividade
+
+- As comunicações sem fio começaram com o **rádio**; o **802.11** criou o Wi-Fi, e a evolução segue com **5G e IoT**.
+- Termos essenciais: **STA, AP, SSID, BSSID, célula**; **roaming** e **handoff** garantem mobilidade.
+
+::: {.callout-note}
+**Atividade:** liste tecnologias sem fio em **ordem cronológica**; depois explique a diferença entre **SSID e BSSID** e cite uma **vantagem** e uma **limitação** das redes sem fio.
+:::
+
+### Referências
+
+- RAPPAPORT, T. S. *Comunicações Sem Fio: Princípios e Práticas*. Pearson.
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- ROCHOL, J. *Sistemas de Comunicação Sem Fio*. Bookman.

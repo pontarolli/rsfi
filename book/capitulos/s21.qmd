@@ -1,0 +1,93 @@
+# Semana 21 — Configuração de Access Points · Wireless Controllers: Conceitos {#sec-s21}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 33:** Configuração de Access Points
+- **Aula 34:** Wireless Controllers: Conceitos
+:::
+
+## Aula 33 — Configuração de Access Points
+
+### Objetivos da Aula
+
+- Conhecer a **interface** de configuração de um AP.
+- Realizar a **configuração básica**: SSID, canal e segurança.
+- Aprofundar: **múltiplos SSIDs**, VLANs e **parâmetros avançados**.
+
+### O Access Point
+
+### Acesso à Configuração
+
+- Descobrir o **endereço IP** do AP (etiqueta ou manual).
+- Acesso pelo **navegador** (interface web); CLI para ajustes finos.
+- Login com **usuário e senha** — trocar o padrão!
+
+### Configurações Básicas
+
+- **SSID:** nome da rede.
+- **Canal:** 1, 6 ou 11 (2,4 GHz) — ou automático.
+- **Modo:** b/g/n/ac/ax.
+- **Potência** de transmissão (dBm).
+
+### Segurança Inicial
+
+::: {.callout-note}
+Trocar a **senha padrão** do AP é a primeira medida de segurança — senhas de fábrica são públicas e conhecidas.
+:::
+
+### Múltiplos SSIDs e VLANs
+
+- Um AP pode oferecer **vários SSIDs**, cada um com **segurança própria** (ex.: "Corporativo" e "Visitantes").
+- **VLANs** isolam o tráfego por rede virtual: associa-se cada SSID a uma **VLAN**.
+- **Testes:** conectar em cada SSID, verificar o isolamento e medir velocidade e cobertura.
+
+### Parâmetros Avançados e Convidados
+
+- **Largura de canal** (20/40/80 MHz), **potência** e **modo** (b/g/n/ac/ax).
+- **Roaming** e balanceamento de clientes entre APs.
+- **Convidados:** rede **isolada**, limite de **banda** e portal de autenticação (*captive portal*).
+
+### Roteiro da Prática e Boas Práticas
+
+### Resumo e Atividade
+
+- O AP se configura por **interface web** (ou CLI): **SSID, canal, modo, potência e segurança**.
+- Segurança: **WPA2/WPA3** e senha forte; **nunca** WEP nem senha padrão.
+- **Múltiplos SSIDs + VLANs** segmentam a rede; convidados ficam isolados.
+
+::: {.callout-note}
+**Atividades:** liste **4** configurações básicas de um AP. Por que trocar a **senha padrão** antes de tudo?
+:::
+
+## Aula 34 — Wireless Controllers: Conceitos
+
+### Objetivos da Aula
+
+- Compreender o papel do **controlador wireless**.
+- Entender o **gerenciamento centralizado**.
+- Conhecer as **arquiteturas** de controlador.
+
+### O Problema e o Wireless Controller
+
+### Vantagens e Aplicações
+
+- Configuração **consistente** e **escalável**.
+- **Roaming** suave entre APs e **monitoramento central**.
+- Aplicações: **campus**, empresas grandes e ambientes com **roaming intenso**.
+
+### Arquiteturas
+
+### Resumo e Atividade
+
+- O **controlador** centraliza a gestão dos APs: config única, roaming e monitoramento.
+- Arquiteturas: **física** (appliance), **virtual** (software) e **cloud-managed**; protocolo **CAPWAP** entre AP e controlador.
+- Aplicações: **campus** e empresas com **muitos APs** e roaming intenso.
+
+::: {.callout-note}
+**Atividades:** por que centralizar o gerenciamento dos APs? Cite **duas vantagens** do controlador.
+:::
+
+### Referências
+
+- MORAES, A. F. *Redes Sem Fio*. Érica.
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- Manual do equipamento do laboratório e documentação dos fabricantes de controladores.

@@ -1,0 +1,100 @@
+# Semana 08 — Interferência e Ruído · Tipos de Antenas: Onidirecionais e Direcionais {#sec-s08}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 13:** Interferência e Ruído
+- **Aula 14:** Tipos de Antenas: Onidirecionais e Direcionais
+:::
+
+## Aula 13 — Interferência e Ruído
+
+### Objetivos da Aula
+
+- Compreender a **interferência** nas redes sem fio.
+- Conhecer as **fontes de ruído**.
+- Relacionar interferência e **desempenho**.
+
+### Interferência: o que é e de onde vem
+
+- Outro sinal **atrapalha** a comunicação — pode vir de redes **vizinhas** ou de **aparelhos**.
+- Degrada **velocidade** e **estabilidade**.
+- Fontes comuns: **Wi-Fi vizinho**, **micro-ondas** e telefones sem fio, **Bluetooth** (2,4 GHz), câmeras e dispositivos sem fio.
+
+### A Faixa de 2,4 GHz e os Canais
+
+- Faixa muito **congestionada**.
+- Poucos canais **não sobrepostos** — só **1, 6 e 11** não se atrapalham.
+- A faixa de **5 GHz** tem muito mais canais e sofre **menos** interferência.
+
+### Ruído e Relação Sinal-Ruído (SNR)
+
+- **Ruído:** sinais **indesejados** de fundo — quanto maior, pior a recepção.
+- **SNR** = relação sinal-ruído, medida em **dB**: sinal forte em relação ao ruído = **boa SNR**.
+- **SNR baixa** → erros e quedas; escolher **canais livres** ajuda a melhorar.
+
+::: {.callout-note}
+Um sinal forte pode ser **inútil** se o **ruído** for igualmente forte: o que importa é a **relação sinal-ruído**.
+:::
+
+### Resumo e Atividade
+
+- **Interferência** degrada o Wi-Fi; a faixa **2,4 GHz** é a mais sujeita.
+- **Canais livres** e **boa SNR** são conceitos-chave.
+
+::: {.callout-note}
+**Atividade:** cite **três** fontes de interferência em casa. Por que a faixa **5 GHz** sofre menos?
+:::
+
+## Aula 14 — Tipos de Antenas: Onidirecionais e Direcionais
+
+### Objetivos da Aula
+
+- Conhecer os **tipos de antenas**.
+- Diferenciar antenas **onidirecionais e direcionais**.
+- Relacionar o tipo de antena ao **uso**.
+
+### O que é uma Antena?
+
+- Dispositivo que **irradia** e **capta** ondas de rádio.
+- Converte sinal elétrico em onda eletromagnética (e vice-versa).
+- Fundamental para o **alcance** e a **cobertura**.
+
+### Padrão de Radiação: Onidirecional × Direcional
+
+- Gráfico que mostra **onde** a antena irradia e com que intensidade.
+- **Lóbulo principal:** direção de maior ganho; **lóbulos laterais:** radiação indesejada.
+- **Onidirecional:** 360° no plano, alcance menor; **direcional:** energia concentrada, maior alcance.
+
+### Tipos Comuns
+
+- **Omni** (bastão) em **roteadores domésticos**; **setorial** cobre um setor de 120°/90°.
+- **Yagi** é a direcional clássica; **parabólica** atende **enlaces de longa distância**.
+
+### Escolhendo a Antena
+
+- APs residenciais usam **omni**; corredores e galpões pedem **setorial**; enlaces **ponto-a-ponto** usam **direcionais/parabólicas**.
+
+| Cenário | Antena |
+|———|——--|
+| Casa/praça | Onidirecional |
+| Corredor/armazém | Setorial |
+| Enlace entre prédios | Direcional |
+| Longa distância | Parabólica |
+
+::: {.callout-note}
+"Onidirecional" **não** significa cobertura perfeita: a energia se distribui e o alcance vertical/horizontal varia.
+:::
+
+### Resumo e Atividade
+
+- Antenas podem ser **onidirecionais** ou **direcionais**.
+- Direcionais concentram energia e **alcançam mais** — a escolha depende do **cenário**.
+
+::: {.callout-note}
+**Atividade:** que antena usar para ligar **dois prédios**? E para cobrir uma **praça**?
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- ROCHOL, J. *Sistemas de Comunicação Sem Fio*. Bookman.
+- RAPPAPORT, T. S. *Comunicações Sem Fio*. Pearson.

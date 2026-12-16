@@ -1,0 +1,88 @@
+# Semana 04 — WMAN e WWAN: Redes Metropolitanas e Amplas · WLL: Acesso Local sem Fio {#sec-s04}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 7:** WMAN e WWAN: Redes Metropolitanas e Amplas
+- **Aula 8:** WLL: Acesso Local sem Fio
+:::
+
+## Aula 7 — WMAN e WWAN: Redes Metropolitanas e Amplas
+
+### Objetivos da Aula
+
+- Definir **WMAN** e **WWAN**.
+- Conhecer suas **tecnologias**.
+- Comparar seus **alcances e usos**.
+
+### WMAN: WiMax
+
+- Rede sem fio de **alcance metropolitano**: cobre uma **cidade** ou região.
+- **WiMax (IEEE 802.16):** banda larga sem fio com alcance de **alguns km** — alternativa ao cabo em regiões **distantes**.
+
+### WWAN: redes celulares
+
+- Rede de **longo alcance**: cobre **regiões e países** — principal exemplo: **redes celulares**.
+- O território é dividido em **células**; a evolução vai do **1G** ao **5G**, com **mobilidade total**.
+
+### Comparação e Aplicações
+
+| Categoria | Alcance | Exemplo |
+|———--|———|———|
+| WLAN | ~100 m | Wi-Fi |
+| WMAN | km | WiMax |
+| WWAN | dezenas de km | 4G/5G |
+
+::: {.callout-note}
+WMAN e WWAN conectam **áreas maiores** — ideais onde não há infraestrutura cabeada disponível.
+:::
+
+### Resumo e Atividade
+
+- **WMAN** cobre cidades (**WiMax**); **WWAN** cobre regiões (**celular 4G/5G**).
+- O alcance cresce da WLAN para a WWAN; a **mobilidade** vem das células e do **handoff**.
+
+::: {.callout-note}
+**Atividade:** dê um exemplo de uso de **WMAN** e de **WWAN**. Compare Wi-Fi e **5G** quanto ao **alcance**.
+:::
+
+## Aula 8 — WLL: Acesso Local sem Fio
+
+### Objetivos da Aula
+
+- Definir **WLL** (Wireless Local Loop).
+- Entender seu papel no acesso à internet.
+- Conhecer aplicações práticas.
+
+### O Problema do "Último Trecho"
+
+- **Wireless Local Loop** = acesso local **sem fio**: substitui o **cabo** entre a operadora e o cliente.
+- Levar internet ao **usuário final** é caro; em áreas **rurais** ou isoladas, passar cabo é difícil — a solução sem fio **reduz custos**.
+
+### Como Funciona
+
+- Uma **estação base** conecta-se à **rede central**; enlaces de **rádio** levam o sinal ao cliente.
+- Equipamentos **ponto-a-ponto** ou **ponto-multiponto**.
+
+### Aplicações, Vantagens e Limitações
+
+- **Aplicações:** internet em **zonas rurais**; provedores **locais** (ISPs sem fio); locais de difícil acesso por cabo.
+- **Vantagens:** instalação **rápida** e barata; atende áreas **remotas**.
+- **Limitações:** depende de **linha de visada** (em alguns casos); sensível a **interferência e clima**; banda menor que a **fibra**.
+
+::: {.callout-note}
+O WLL é essencial para **incluir digitalmente** regiões onde o cabo não chega — um tema de **cidadania**.
+:::
+
+### Resumo e Atividade
+
+- **WLL** leva o acesso sem fio ao usuário final, reduzindo o custo do "**último trecho**".
+- Útil em áreas **rurais e remotas**; exige visada e sofre com o clima.
+
+::: {.callout-note}
+**Atividade:** em que situação o **WLL** é melhor que o cabo? Cite **uma vantagem** e **uma limitação**.
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- RAPPAPORT, T. S. *Comunicações Sem Fio*. Pearson.
+- ROCHOL, J. *Sistemas de Comunicação Sem Fio*. Bookman.

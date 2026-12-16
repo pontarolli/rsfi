@@ -1,0 +1,93 @@
+# Semana 09 — Ganho de Sinal e Potência · Identificação de Antenas em Laboratório {#sec-s09}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 15:** Ganho de Sinal e Potência
+- **Aula 16:** Prática: Identificação de Antenas em Laboratório
+:::
+
+## Aula 15 — Ganho de Sinal e Potência
+
+### Objetivos da Aula
+
+- Compreender o conceito de **ganho**.
+- Diferenciar **dBi, dBd e EIRP**.
+- Calcular um **balanço de enlace** simples.
+
+### O que é Ganho?
+
+- Capacidade da antena de **concentrar** energia em uma direção.
+- **Não cria** energia: apenas **redistribui** a potência do rádio.
+- Medido em **dBi** (referência isotrópica).
+
+### dBi e dBd
+
+- **dBi:** ganho em relação a uma antena **isotrópica**.
+- **dBd:** ganho em relação a um **dipolo**.
+- Relação: **dBd + 2,15 = dBi** (o dipolo tem 2,15 dBi).
+
+### Potência, EIRP e Perdas
+
+- Potência definida pelo **rádio** (ex.: 100 mW = **20 dBm**), limitada pela **legislação**.
+- **EIRP** = potência + ganho da antena − perdas; define o **alcance real**.
+- **Cabos** e conectores atenuam — cabos longos = **mais perda**.
+
+::: {.callout-note}
+Aumentar o **ganho da antena** é uma forma eficiente de ampliar o alcance **sem** elevar a potência do rádio.
+:::
+
+### Resumo e Atividade
+
+- **Ganho** concentra energia (dBi/dBd); **EIRP** resume o balanço do enlace.
+- Cabos e perdas precisam ser **contabilizados**.
+
+::: {.callout-note}
+**Atividade:** calcule o **EIRP**: 17 dBm $+$ 12 dBi $-$ 1 dB. Converta **10 dBi** para dBd.
+:::
+
+## Aula 16 — Prática: Identificação de Antenas em Laboratório
+
+### Objetivos da Aula
+
+- **Identificar** antenas reais no laboratório.
+- Reconhecer **tipos e ganhos**.
+- Relacionar a antena ao seu **uso**.
+
+### Aula de Hoje
+
+- Aula **prática em laboratório**: observação e manuseio de **antenas**.
+- Registrar as características de cada uma: **tipo** (omni, setorial, direcional), **ganho** indicado (dBi), **conector** e cabo, **faixa** de frequência.
+
+### Roteiro da Prática
+
+### Registro em Tabela
+
+| Antena | Tipo | Ganho (dBi) | Uso indicado |
+|——--|——|————-|————--|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+### Cuidados
+
+- Manusear com **cuidado** (não dobrar elementos).
+- Evitar **curto-circuitos** nos conectores.
+- **Desligar** os rádios antes de trocar antenas.
+
+::: {.callout-note}
+**Nunca** ligue um rádio sem antena conectada: isso pode **danificar** o equipamento.
+:::
+
+### Discussão e Resumo
+
+- Identificamos **antenas** reais e relacionamos **tipo, ganho e uso**.
+- Praticamos o **manuseio correto** dos equipamentos.
+
+::: {.callout-note}
+**Discussão:** que antena serve para um **enlace entre prédios**? Qual é mais adequada para **cobrir uma sala**?
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- RAPPAPORT, T. S. *Comunicações Sem Fio*. Pearson.
+- Manual dos equipamentos do laboratório.

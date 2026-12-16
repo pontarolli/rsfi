@@ -1,0 +1,95 @@
+# Semana 02 — Transmissão por Ondas de Rádio · Categorias de Redes sem Fio: Visão Geral {#sec-s02}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 3:** Transmissão por Ondas de Rádio
+- **Aula 4:** Categorias de Redes sem Fio: Visão Geral
+:::
+
+## Aula 3 — Transmissão por Ondas de Rádio
+
+### Objetivos da Aula
+
+- Compreender como a informação viaja **pelo ar**.
+- Conhecer o **espectro eletromagnético**.
+- Entender **frequência** e **comprimento de onda**.
+
+### O Espectro Eletromagnético
+
+- Conjunto de **todas** as ondas eletromagnéticas: rádio, micro-ondas, infravermelho, luz e raios X.
+- As comunicações sem fio usam a **radiofrequência (RF)**.
+
+### Ondas de Rádio e Frequência
+
+- Propagam-se **pelo espaço**, sem meio físico, à **velocidade da luz**; transportam energia que carrega **informação**.
+- **Frequência:** número de **oscilações por segundo**, medida em **hertz (Hz)**. Wi-Fi: **2,4 GHz** e **5 GHz**.
+
+### Comprimento de Onda
+
+- Distância entre dois **picos** da onda: maior frequência $\Rightarrow$ **menor** comprimento de onda.
+- **$\lambda = c / f$** ($c \approx 3\times10^8$ m/s).
+
+### Conferindo a conta e faixas usadas
+
+- Com **c** $\approx 3\times10^8$ m/s: para **2,4 GHz**, $\lambda \approx$ 12,5 cm; para **5 GHz**, $\lambda \approx$ 6 cm.
+
+| Faixa | Uso típico |
+|——-|———--|
+| 2,4 GHz | Wi-Fi, Bluetooth |
+| 5 GHz | Wi-Fi (mais canais) |
+| 6 GHz | Wi-Fi 6E |
+| 60 GHz | WiGig (curta distância) |
+
+::: {.callout-note}
+Frequências mais **altas** transmitem mais dados, mas atingem distâncias **menores** e penetram pior em obstáculos.
+:::
+
+### Resumo e Atividade
+
+- A comunicação sem fio usa **ondas de rádio**; **frequência** e **comprimento de onda** definem o comportamento.
+- **2,4 e 5 GHz** são as faixas do Wi-Fi.
+
+::: {.callout-note}
+**Atividade:** calcule o comprimento de onda para **5 GHz**. Explique por que o **2,4 GHz** alcança mais longe.
+:::
+
+## Aula 4 — Categorias de Redes sem Fio: Visão Geral
+
+### Objetivos da Aula
+
+- Conhecer as **categorias** de redes sem fio.
+- Entender os critérios de **classificação**.
+- Situar cada tecnologia em sua categoria.
+
+### Por que Categorizar?
+
+- As redes variam por **alcance** e **finalidade**; cada categoria tem **padrões** e tecnologias próprios.
+- O critério principal é o **alcance típico** — ele ajuda a escolher a solução **correta**.
+
+### As Cinco Categorias
+
+- **WPAN** — rede **pessoal** (curtíssimo alcance). **WLAN** — rede **local** (prédio/campus).
+- **WMAN** — rede **metropolitana** (cidade). **WWAN** — rede **ampla** (país/região).
+- **WLL** — acesso local sem fio (substitui o "**último trecho**" de cabo).
+
+### Tecnologias e Aplicações
+
+- **WPAN:** Bluetooth, ZigBee. **WLAN:** Wi-Fi (802.11). **WMAN:** WiMax (802.16). **WWAN:** celular (4G/5G). **WLL:** enlaces P2P.
+
+::: {.callout-note}
+As categorias se **sobrepõem** na prática: hoje um celular usa WPAN (Bluetooth), WLAN (Wi-Fi) e WWAN (4G/5G) **ao mesmo tempo**.
+:::
+
+### Resumo e Atividade
+
+- As redes sem fio se classificam por **alcance**: **WPAN, WLAN, WMAN, WWAN** e **WLL**.
+- Cada categoria tem tecnologias e usos próprios.
+
+::: {.callout-note}
+**Atividade:** associe **Wi-Fi, Bluetooth, 5G e WiMax** às categorias. Depois, dê um exemplo de uso de cada categoria.
+:::
+
+### Referências
+
+- RAPPAPORT, T. S. *Comunicações Sem Fio*. Pearson.
+- ROCHOL, J. *Sistemas de Comunicação Sem Fio*. Bookman.
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.

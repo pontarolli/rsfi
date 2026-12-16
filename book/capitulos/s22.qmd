@@ -1,0 +1,100 @@
+# Semana 22 — Configuração de AP e Controller · Segurança em Redes sem Fio: Fundamentos {#sec-s22}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 35:** Prática: Configuração de AP e Controller
+- **Aula 36:** Segurança em Redes sem Fio: Fundamentos
+:::
+
+## Aula 35 — Prática: Configuração de AP e Controller
+
+### Objetivos da Aula
+
+- **Configurar** AP gerenciado por controller.
+- Testar **roaming** e **políticas**.
+- Consolidar a prática de gestão centralizada.
+
+::: {.callout-note}
+Aula **prática em laboratório**: configuração de **AP + controller** e testes de **conexão e mobilidade**.
+:::
+
+### Roteiro da Prática
+
+### Testes de Roaming
+
+- Conectar em diferentes pontos do **laboratório**.
+- Observar a **troca de AP** (roaming) e medir **cobertura** e **velocidade**.
+
+### Registro e Cuidados
+
+| Local | AP conectado | Sinal | Observação |
+|——-|————--|——-|————|
+| | | | |
+| | | | |
+
+- **Não alterar** configurações fora do escopo.
+- **Anotar** as mudanças feitas e **restaurar** ao final, se necessário.
+
+::: {.callout-note}
+Testar o **roaming** na prática mostra a diferença entre vários APs "soltos" e uma rede **centralizada**.
+:::
+
+### Resumo e Discussão
+
+- Configuramos **AP e controller**, aplicamos **políticas e SSID** e testamos **roaming** e cobertura.
+- Registramos os testes e respeitamos os limites do laboratório.
+
+::: {.callout-note}
+**Discussão:** o roaming foi **transparente**? Que **problemas** apareceram durante os testes?
+:::
+
+## Aula 36 — Segurança em Redes sem Fio: Fundamentos
+
+### Objetivos da Aula
+
+- Compreender por que a segurança sem fio é **crítica**.
+- Conhecer as **ameaças** principais.
+- Entender os **pilares** da segurança.
+
+### Por que é Crítico?
+
+- O sinal **ultrapassa** paredes.
+- Qualquer um ao alcance pode **capturar** o tráfego.
+- Diferente do cabo, o meio é **aberto**.
+
+### Ameaças Comuns
+
+### Pilares da Segurança
+
+- **Confidencialidade** (dados protegidos), **integridade** (não alterados).
+- **Autenticação** (identidade provada), **disponibilidade** (acesso garantido).
+
+### Autenticação e Criptografia
+
+- **Autenticação:** quem pode entrar.
+- **Criptografia:** embaralhar os dados.
+- Ambas são necessárias.
+
+::: {.callout-note}
+Uma rede **aberta** é como uma conversa em voz alta numa praça: qualquer um pode ouvir.
+:::
+
+### Camadas de Proteção e Boas Práticas
+
+- **Rede:** WPA2/WPA3 · **Usuário:** senhas e 2FA · **Dispositivo:** atualizações · **Monitoramento:** detectar intrusos.
+- Nunca rede **aberta** para dados sensíveis; usar **VPN** em redes públicas; senhas **fortes** e firmwares **atualizados**.
+
+### Resumo e Atividade
+
+- O sinal sem fio é **aberto** e exige proteção: o rádio **vaza** para fora das paredes.
+- Ameaças: **espionagem**, **acesso indevido**, **AP falso** e **DoS**.
+- Segurança = **autenticação + criptografia**, em **camadas** (rede, usuário, dispositivo, monitoramento).
+
+::: {.callout-note}
+**Atividades:** liste **três** ameaças ao Wi-Fi. Por que uma rede **aberta** é perigosa?
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- MORAES, A. F. *Redes Sem Fio*. Érica.
+- Manual do equipamento do laboratório.

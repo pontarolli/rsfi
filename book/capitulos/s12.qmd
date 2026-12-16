@@ -1,0 +1,99 @@
+# Semana 12 — Arquiteturas de Redes Wireless · Topologias: Infraestrutura e Ad Hoc {#sec-s12}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 19:** Arquiteturas de Redes Wireless
+- **Aula 20:** Topologias: Infraestrutura e Ad Hoc
+:::
+
+## Aula 19 — Arquiteturas de Redes Wireless
+
+### Objetivos da Aula
+
+- Conhecer as **arquiteturas** das redes wireless.
+- Entender os papéis de **AP e estação**.
+- Diferenciar os **modos** de operação.
+
+### Infraestrutura × Ad Hoc
+
+- **Infraestrutura:** clientes se conectam a um **AP**, que liga a WLAN à rede **cabeada** — modelo mais **comum**.
+- **Ad hoc:** dispositivos se conectam **diretamente**, sem AP intermediário — compartilhamento **pontual**.
+
+### Mesh e Modos do 802.11
+
+- **Modos do 802.11:** **infrastructure** (via AP), **ad hoc** (direto entre estações) e **mesh**.
+- **Mesh:** APs se comunicam **entre si** — rotas **alternativas** e **redundância**, comuns em coberturas grandes.
+
+### Elementos: STA, AP, DS e Portal
+
+- **STA:** estação (cliente) · **AP:** ponto de acesso.
+- **DS:** sistema de distribuição (backbone) — liga vários APs e permite **roaming**; **portal** liga a **outras redes**.
+
+::: {.callout-note}
+A arquitetura **em infraestrutura** domina o mundo real: quase todo Wi-Fi passa por um **AP** ligado à rede cabeada.
+:::
+
+### Serviços do 802.11
+
+- **Associação:** conectar-se ao AP.
+- **Autenticação:** identificar-se.
+- **Reassociação:** trocar de AP (**roaming**).
+
+### Resumo e Atividade
+
+- Arquiteturas: **infraestrutura, ad hoc e mesh**; elementos **STA, AP, DS e portal**.
+- Serviços: **associação, autenticação e roaming**.
+
+::: {.callout-note}
+**Atividade:** compare **infraestrutura** e **ad hoc**. O que é o **sistema de distribuição**?
+:::
+
+## Aula 20 — Topologias: Infraestrutura e Ad Hoc
+
+### Objetivos da Aula
+
+- Compreender as **topologias** das redes sem fio.
+- Diferenciar **BSS, ESS, IBSS**.
+- Relacionar topologia e **aplicação**.
+
+### Topologia e BSS
+
+- **Topologia:** como os dispositivos se **organizam** — define **cobertura e desempenho**.
+- **BSS:** uma **célula** com um AP e suas estações — unidade básica da WLAN, identificada por **BSSID**.
+
+### ESS: Várias Células, Mesmo SSID
+
+- **ESS:** vários **BSS** interligados, com o **mesmo SSID**.
+- Garante **roaming** e **cobertura ampla**.
+
+### IBSS e Mesh
+
+- **IBSS (ad hoc):** rede **independente**, sem AP — uso pontual (ex.: trocar arquivos).
+- **Mesh:** APs conectados **entre si**, com **redundância**.
+
+### Comparação
+
+| Topologia | AP | Uso |
+|———--|—-|—-|
+| BSS | 1 | Célula única |
+| ESS | vários | Campus |
+| IBSS | nenhum | Ad hoc |
+| Mesh | vários | Cobertura robusta |
+
+::: {.callout-note}
+Do **BSS** ao **ESS** é só "ligar vários APs com o mesmo nome" — é isso que permite caminhar pelo campus sem perder o Wi-Fi.
+:::
+
+### Resumo e Atividade
+
+- **BSS:** célula única · **ESS:** várias células (**roaming**).
+- **IBSS:** ad hoc sem AP · **Mesh:** malha com redundância.
+
+::: {.callout-note}
+**Atividade:** o Wi-Fi do IFSP é **BSS** ou **ESS**? Por quê? Quando usar **ad hoc**?
+:::
+
+### Referências
+
+- SILVA, F. R. et al. *Redes Sem Fio*. Grupo A, 2021.
+- ROCHOL, J. *Sistemas de Comunicação Sem Fio*. Bookman.
+- MORAES, A. F. *Redes Sem Fio*. Érica.
